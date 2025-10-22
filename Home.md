@@ -1,9 +1,7 @@
-# Welcome to the vg-website.github.io wiki!
-
+# Welcome to the vg-website.github.io Wiki!
 
 ***
 
+This site uses [Microsoft Clarity](https://clarity.microsoft.com) to track user interactions, including clicks, navigation, and screen recordings. All data is securely stored and used to improve user experience.
 
-This site uses microsoft clarity[^1] to track all actions, clicks, interactions and recored your screen. All of the data is securely stored. Please enjoy 👍 
-
-[^1]: Microsoft clartiy can be found at https://clarity.microsoft.com!
+We hope you enjoy exploring the site! 👍
